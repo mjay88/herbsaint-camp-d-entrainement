@@ -47,6 +47,7 @@ https://github.com/user-attachments/assets/054872fc-68ae-4db7-bdd4-15f4cfc5cff1
 
 _Work through the lessons in order._
 _Answer each question correctly to reach the end of the lesson._
+
 https://github.com/user-attachments/assets/cec558a9-c538-4b53-8954-5ba3af438576
 
 ### Flash cards
