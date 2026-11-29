@@ -36,7 +36,7 @@ Herbsaint already recruits and vets candidates well, and its most experienced st
 Units and lessons follow the same sequence as the server tests. Each lesson is a series of questions.
 
 https://github.com/user-attachments/assets/054872fc-68ae-4db7-bdd4-15f4cfc5cff1
-<video src="public/gifs/tutorial-1.mp4" autoplay loop muted playsinline width="600"></video>
+
 
 
 
