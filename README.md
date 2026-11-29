@@ -35,31 +35,40 @@ Herbsaint already recruits and vets candidates well, and its most experienced st
 
 Units and lessons follow the same sequence as the server tests. Each lesson is a series of questions.
 
+https://github.com/user-attachments/assets/054872fc-68ae-4db7-bdd4-15f4cfc5cff1
 <video src="public/gifs/tutorial-1.mp4" autoplay loop muted playsinline width="600"></video>
 
+
+
+
+
+
+
+
 _Work through the lessons in order._
-
-<video src="public/gifs/tutorial-2.mp4" autoplay loop muted playsinline width="600"></video>
-
 _Answer each question correctly to reach the end of the lesson._
+https://github.com/user-attachments/assets/cec558a9-c538-4b53-8954-5ba3af438576
 
 ### Flash cards
 
 Extra practice on menu items, organized by menu section (soups & salads, small plates, sides, and so on). Liking a card adds it to your **Saved** deck for focused review.
 
-<video src="public/gifs/tutorial-3.mp4" autoplay loop muted playsinline width="600"></video>
+https://github.com/user-attachments/assets/5f1f0727-02c9-4153-8d7e-ea99b563d7c7
+
 
 ### Leaderboard
 
 A leaderboard of the top 10 learners by XP.These could be tied to real rewards such as gift cards.
 
-<video src="public/gifs/tutorial-4.mp4" autoplay loop muted playsinline width="600"></video>
+https://github.com/user-attachments/assets/10219a56-043a-4d4e-bf0e-cd14f70f37e5
+
 
 ### Bodega
 
 A library of extra training documents and resources.
 
-<video src="public/gifs/tutorial-5.mp4" autoplay loop muted playsinline width="600"></video>
+https://github.com/user-attachments/assets/c0a64fa3-7496-470a-853d-5e785c7a6516
+
 
 ### Also included
 
