@@ -121,9 +121,9 @@ export const Deck = ({ initialCards, savedCards }: Props) => {
   };
 
   const toggleSavedCard = () => {
-    console.log("firing toggleSavedCard from deck.tsx");
+    // console.log("firing toggleSavedCard from deck.tsx");
     startTransition(() => {
-      console.log("currentCard", currentCard);
+      // console.log("currentCard", currentCard);
       toggleUserSavedCard(currentCard.id, currentCard.category)
         .then((res) => {
           setIsCardSaved((prevState) => !prevState);
